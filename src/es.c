@@ -6380,7 +6380,7 @@ static int _es_main(void)
 	
 	_es_output_handle = GetStdHandle(STD_OUTPUT_HANDLE);
 	
-	_es_cp = GetConsoleCP();
+	_es_cp = GetConsoleOutputCP();
 
 	// get console info.
 	
